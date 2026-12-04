@@ -449,7 +449,7 @@ def _ensure_preference_row(conn, user_id: int):
         c.execute(
             """INSERT INTO user_preferences
                (user_id, monthly_income, emergency_fund_target, preferred_lang,
-                currency, theme, notifications_enabled, auto_categorize,
+                currency, theme, font_family, notifications_enabled, auto_categorize,
                 show_charts, default_expense_type, budget_alert_threshold,
                 bill_processing_method, created_at, updated_at)
                VALUES (?, 0, 0, 'en', 'GEL', 'light', 'Segoe UI', 1, 1, 1, 'fixed', 0.8, 'openrouter', ?, ?)""",
