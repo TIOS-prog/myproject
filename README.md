@@ -134,7 +134,7 @@ Open **http://localhost:8508** (or the port shown in your terminal) in your brow
 - Prices from gamige.com; RAG from Wikipedia. Verify in-store before buying.
 - **No cloud sync**: data stays in local SQLite file (`finance.db`)
 - Works best for households in Tbilisi, Georgia — prices are Tbilisi-specific
-- Georgians can type in Georgian; the assistant will respond in Georgian automatically
+
 
 ## 🔮 Roadmap (post-MVP)
 
